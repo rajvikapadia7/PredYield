@@ -1,0 +1,379 @@
+{% extends "layout.html" %}
+{% block content %}
+    <!-- Start Breadcrumb 
+    ============================================= -->
+    <div class="breadcrumb-area text-center shadow dark bg-fixed text-light" style="background-image: url({{ url_for('static', filename='s3.jpg') }});">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 offset-lg-6 ">
+                    <h1>Data Visualization by state</h1>
+                    <ul class="breadcrumb">
+                        <li><a href="#">State</a></li>
+                        <li class="active"><a href=data2>Crops</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Breadcrumb -->
+
+    <center style="padding-top: 75px;"> <h4> Guidelines :</h4> </center>
+<div style="padding-left: 50px; padding-right: 50px;"class="row">
+    
+  <div style=""class="col-sm-6"
+  >
+    <ul class="list-group">
+  <li class="list-group-item">You can hover on any of the state and click on the name to navigate to that page</li>
+  <li class="list-group-item">Every plot contains a handly tool bar in top-right</li>
+  <li class="list-group-item">To compare limited states you can diseclect the states and compare only what you are focusing on</li>
+</ul>
+  </div>
+  <div class="col-sm-6">
+    <ul class="list-group">
+  <li class="list-group-item">All the graphs are interactive </li>
+  <li class="list-group-item">You can zoom in and out, select spectic parts and hover over graph lines</li>
+  <li class="list-group-item">You can always reset back to the initial graph and start exploring all over.<br><br></li>
+</ul>
+  </div>
+</div>
+
+	<!--Form Section-->
+
+	<div class="container">
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='1.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state1 target="_blank">Andhra Pradesh</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='2.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state2 target="_blank">Assam</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='3.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state3 target="_blank">Bihar</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='4.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state4 target="_blank">Chhattisgarh</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	  </div>
+
+	  <div class="container">
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='5.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state5 target="_blank">Gujarat</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='6.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state6 target="_blank">Haryana</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='7.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state7 target="_blank">Himachal Pradesh</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='8.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state8 target="_blank">Jharkhand</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	  </div>
+
+	  <div class="container">
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='9.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state9 target="_blank">Karnataka</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='10.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state10 target="_blank">Kerala</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='11.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state11 target="_blank">Madhya Pradesh</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='12.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state12 target="_blank">Maharashtra</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	  </div>
+
+	  <div class="container">
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='13.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state13 target="_blank">Orissa</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='14.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state14 target="_blank">Punjab</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='15.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state15 target="_blank">Rajasthan</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='16.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state16 target="_blank">Tamil Nadu</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	  </div>
+
+	    <div class="container">
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='17.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state17 target="_blank">Telangana</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='18.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state18 target="_blank">Uttar Pradesh</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='19.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state19 target="_blank">Uttarakhand</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	    <div class="card">
+	      <div class="face face1">
+	        <div class="content">
+	          <div class="icon">
+	          	<img class="vertical-center" src="{{ url_for('static', filename='20.jpeg') }}">
+	          </div>
+	        </div>
+	      </div>
+	      <div class="face face2">
+	        <div class="content">
+	          <h3>
+	            <a href=state20 target="_blank">West Bengal</a>
+	          </h3>
+	        </div>
+	      </div>
+	    </div>
+	  </div>
+
+
+	<!-- Form section -->
+{% endblock content %}

@@ -1,0 +1,19 @@
+{% extends "layout.html" %}
+{% block content %}
+     <h2 style="text-align: center; margin: 0px; color: black">
+    <b>Cotton</b>
+    </h2>
+    <br />
+
+    <div>
+        <iframe src="{{ url_for('static', filename='4ca.html') }}" height = "500 px" width="85%" align-text="center" ></iframe>
+    </div>
+    <br></br>
+    <div>
+        <iframe src="{{ url_for('static', filename='4cp.html') }}" height = "500 px" width="85%" align-text="center" ></iframe>
+    </div>
+    <br></br>
+    <div>
+        <iframe src="{{ url_for('static', filename='4cy.html') }}" height = "500 px" width="85%" align-text="center" ></iframe>
+    </div>
+{% endblock content %}

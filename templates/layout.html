@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html>
+<style>
+form {
+    margin: auto;
+    width: 80%;
+    text-align: center;
+}
+.result {
+    margin: auto;
+    width: 35%;
+    border: 1px solid #ccc;
+}
+.form-container{
+    width: 70%;
+    margin: auto;
+    background: #f0f0f0;
+    padding: 35px 0px;
+
+}
+</style>
+<head>
+    <!-- ========== Meta Tags ========== -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Farmi - Organic Farm Agriculture Template">
+
+    <!-- ========== Page Title ========== -->
+    <title>PredYield - Agriculture Yield Prediction</title>
+
+    <!-- ========== Favicon Icon ========== -->
+    <link rel="shortcut icon" href="{{ url_for('static', filename='favicon.png') }}" type="image/x-icon">
+
+    <!-- ========== Start Stylesheet ========== -->
+    <link href="{{ url_for('static', filename='bootstrap.min.css') }}" rel="stylesheet" />
+    <link href="{{ url_for('static', filename='font-awesome.min.css') }}" rel="stylesheet" />
+    <link href="{{ url_for('static', filename='themify-icons.css') }}" rel="stylesheet" />
+    <link href="{{ url_for('static', filename='flaticon-set.css') }}" rel="stylesheet" />
+    <link href="{{ url_for('static', filename='magnific-popup.css') }}" rel="stylesheet" />
+    <link href="{{ url_for('static', filename='owl.carousel.min.css') }}" rel="stylesheet" />
+    <link href="{{ url_for('static', filename='owl.theme.default.min.css') }}" rel="stylesheet" />
+    <link href="{{ url_for('static', filename='animate.css') }}" rel="stylesheet" />
+    <link href="{{ url_for('static', filename='bootsnav.css') }}" rel="stylesheet" />
+    <link href="{{ url_for('static', filename='style.css') }}" rel="stylesheet">
+    <link href="{{ url_for('static', filename='responsive.css') }}" rel="stylesheet" />
+    
+
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="assets/js/html5/html5shiv.min.js"></script>
+      <script src="assets/js/html5/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+
+<body>
+  <header id="home">
+
+        <!-- Start Navigation -->
+        <nav class="navbar navbar-default navbar-sticky bootsnav">
+
+            <div class="container">
+
+                <!-- Start Atribute Navigation -->
+              <!--   <div class="attr-nav inc-border">
+                    <ul>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" >
+                                <i class="fa fa-shopping-basket"></i>
+                                <span class="badge">3</span>
+                            </a>
+                            <ul class="dropdown-menu cart-list">
+                                <li>
+                                    <a href="#" class="photo"><img src="assets/img/100x100.png" class="cart-thumb" alt="" /></a>
+                                    <h6><a href="#">Delica omtantur </a></h6>
+                                    <p>2x - <span class="price">$99.99</span></p>
+                                </li>
+                                <li>
+                                    <a href="#" class="photo"><img src="assets/img/100x100.png" class="cart-thumb" alt="" /></a>
+                                    <h6><a href="#">Omnes ocurreret</a></h6>
+                                    <p>1x - <span class="price">$33.33</span></p>
+                                </li>
+                                <li>
+                                    <a href="#" class="photo"><img src="assets/img/100x100.png" class="cart-thumb" alt="" /></a>
+                                    <h6><a href="#">Agam facilisis</a></h6>
+                                    <p>2x - <span class="price">$99.99</span></p>
+                                </li>
+                                <li class="total">
+                                    <span class="pull-right"><strong>Total</strong>: $0.00</span>
+                                    <a href="#" class="btn btn-default btn-cart">Cart</a>
+                                </li>
+                            </ul>
+                        </li>
+                        <li class="side-menu"><a href="#"><i class="fa fa-bars"></i></a></li>
+                    </ul>
+                </div>    -->     
+                <!-- End Atribute Navigation -->
+
+                <!-- Start Header Navigation -->
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
+                        <i class="fa fa-bars"></i>
+                    </button>
+                    <a class="navbar-brand" href=index>
+                        <img src="{{ url_for('static', filename='logo.png') }}" class="logo" alt="Logo">
+                    </a>
+                </div>
+                <!-- End Header Navigation -->
+
+                <!-- Collect the nav links, forms, and other content for toggling -->
+                <div class="collapse navbar-collapse" id="navbar-menu">
+                    <ul class="nav navbar-nav navbar-right" data-in="fadeInDown" data-out="fadeOutUp">
+                        <li>
+                            <a href=index >Home</a>
+                            <!-- <ul class="dropdown-menu">
+                                <li><a href="index-1.html">Home Version One</a></li>
+                                <li><a href="index-2.html">Home Version Two</a></li>
+                                <li><a href="index-3.html">Home Version Three</a></li>
+                                <li><a href="index-3.html">Home Version Three</a></li>
+                            </ul> -->
+                        </li>
+                        <li><a href=data>Data Visulaization</a></li>
+                        <li><a href=model>Prediction</a></li>
+                        <li><a href=general>Insights</a></li>
+                        <!-- <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" >Pages</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="services.html">Services</a></li>
+                                <li><a href="team.html">Farmers</a></li>
+                                <li><a href="contact.html">Get in Touch</a></li>
+                                <li><a href="404.html">Error Page</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" >Blog</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="blog-standard.html">Blog Standard</a></li>
+                                <li><a href="blog-with-sidebar.html">Blog With Sidebar</a></li>
+                                <li><a href="blog-2-colum.html">Blog Grid Two Colum</a></li>
+                                <li><a href="blog-3-colum.html">Blog Grid Three Colum</a></li>
+                                <li><a href="blog-single.html">Blog Single</a></li>
+                                <li><a href="blog-single-with-sidebar.html">Blog Single With Sidebar</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="contact.html">Contact</a></li> -->
+                    </ul>
+                </div><!-- /.navbar-collapse -->
+            </div>
+        </nav>
+        <!-- End Navigation -->
+
+    </header>
+    <style>
+
+        .container {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .container .card {
+        position: relative;
+        border-radius: 10px;
+    }
+
+    .container .card .icon {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: white;
+        transition: 0.7s;
+        z-index: 1;
+    }
+
+    .container .card .icon .fa {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 80px;
+        transition: 0.7s;
+        color: #fff;
+    }
+
+    i {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 80px;
+        transition: 0.7s;
+        color: #fff;
+    }
+
+    .container .card .face {
+        width: 200px;
+        height: 150px;
+        transition: 0.5s;
+    }
+
+    .container .card .face.face1 {
+        position: relative;
+        background: #333;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 1;
+        transform: translateY(100px);
+    }
+
+    .container .card:hover .face.face1{
+        background: #ff0057;
+        transform: translateY(0px);
+    }
+
+    .container .card .face.face1 .content {
+        opacity: 1;
+        transition: 0.5s;
+    }
+
+    .container .card:hover .face.face1 .content {
+        opacity: 1;
+    }
+
+    .container .card .face.face1 .content i{
+        max-width: 100px;
+    }
+
+    .container .card .face.face2 {
+        position: relative;
+        background: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        box-sizing: border-box;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        transform: translateY(-50px);
+    }
+
+    .container .card:hover .face.face2{
+        transform: translateY(0);
+    }
+
+    .container .card .face.face2 .content p {
+        margin: 0;
+        padding: 0;
+        text-align: center;
+        color: #414141;
+    }
+
+    .container .card .face.face2 .content h3 {
+        margin: 0 0 10px 0;
+        padding: 0;
+        color: #fff;
+        font-size: 24px;
+        text-align: center;
+        color: #414141;
+    } 
+
+    .container a {
+        text-decoration: none;
+        color: #414141; 
+    }
+     .vertical-center{
+      margin: 0;
+      position: absolute;
+      top: 50%;
+      -ms-transform: translateY(-50%);
+      transform: translateY(-50%);
+    }
+    .row{
+      padding-top: 50px;
+      padding-left: 50px;
+      padding-right: 50px;
+    }
+
+
+      
+    </style>
+
+    {% block content %}{% endblock %}
+
+    <!-- Start Footer 
+    ============================================= -->
+    <footer class="bg-dark text-light">
+        <!-- Fixed Shape -->
+        <div class="fixed-shape">
+            <img src="{{ url_for('static', filename='new2.png') }}" alt="Shape">
+        </div>
+        <!-- Fixed Shape -->
+        <div class="container">
+            <div class="f-items default-padding">
+                <div class="row">
+                    <!-- Single Itme -->
+                    <div class="col-lg-12 offset-lg-9">
+                        <div class="f-item about">
+                            <img src="{{ url_for('static', filename='logo.png') }}" alt="Logo">
+                            <p id="footertext ">
+                                Cultivating ideas for better tommorow.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- End Single Itme -->
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- End Footer -->
+
+
+    <!-- jQuery Frameworks
+    ============================================= -->
+    <script src="{{ url_for('static', filename='jquery-1.12.4.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='popper.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='bootstrap.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='jquery.appear.js') }}"></script>
+    <script src="{{ url_for('static', filename='jquery.easing.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='jquery.magnific-popup.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='modernizr.custom.13711.js') }}"></script>
+    <script src="{{ url_for('static', filename='owl.carousel.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='wow.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='progress-bar.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='isotope.pkgd.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='imagesloaded.pkgd.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='count-to.js') }}"></script>
+    <script src="{{ url_for('static', filename='YTPlayer.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='jquery.nice-select.min.js') }}"></script>
+    <script src="{{ url_for('static', filename='bootsnav.js') }}"></script>
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+
+
+</body>
+</html>

@@ -1,0 +1,244 @@
+{% extends "layout.html" %}
+{% block content %}
+    <!-- Start Banner 
+    ============================================= -->
+    <div id="banner"class="banner-area content-less inc-shape">
+        <div id="bootcarousel" class="carousel large-text text-light slide carousel-fade animate_text" data-ride="carousel">
+
+            <!-- Wrapper for slides -->
+            <div class="carousel-inner">
+                <div class="carousel-item bg-cover active" style="background-image: url({{ url_for('static', filename='s3.jpg') }});">
+                    <div class="box-table">
+                        <div class="box-cell shadow dark">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-lg-10 offset-lg-2">
+                                        <div class="content">
+                                            <h4 data-animation="animated zoomInRight">Easy and interactive</h4>
+                                            <h2 data-animation="animated slideInRight">Data Visualization</h2>
+                                            
+                                            <a data-animation="animated zoomInUp" class="btn circle btn-theme effect btn-md" href=data>Discover More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item bg-cover" style="background-image: url({{ url_for('static', filename='s4.jpg') }});">
+                    <div class="box-table">
+                        <div class="box-cell shadow dark">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-lg-10 offset-lg-2">
+                                        <div class="content">
+                                            <h4 data-animation="animated slideInLeft">Accurate</h4>
+                                            <h2 data-animation="animated slideInUp">Prediction</h2>
+                                            <a data-animation="animated zoomInUp" class="btn circle btn-theme effect btn-md" href=model>Discover More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item bg-cover" style="background-image: url({{ url_for('static', filename='s6.jpg') }});">
+                    <div class="box-table">
+                        <div class="box-cell shadow dark">
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-lg-10 offset-lg-2">
+                                        <div class="content">
+                                            <h4 data-animation="animated slideInLeft">There's always more</h4>
+                                            <h2 data-animation="animated slideInUp">General Insigts</h2>
+                                            <a data-animation="animated zoomInUp" class="btn circle btn-theme effect btn-md" href=general>Discover More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- End Wrapper for slides -->
+
+            <!-- Left and right controls -->
+            <a class="left carousel-control light" href="#bootcarousel" data-slide="prev">
+                <!-- <i class="ti-angle-left"></i> -->
+                <p><</p>
+                <span class="sr-only">Previous</span>
+            </a>
+            <a class="right carousel-control light" href="#bootcarousel" data-slide="next">
+                <!-- <i class="ti-angle-right"></i> -->
+                <p>></p>
+                <span class="sr-only">Next</span>
+            </a>
+
+        </div>
+    </div>
+    <!-- End Banner -->
+
+    <!-- Star About Area
+    ============================================= -->
+    <div id="about"class="about-content-area single-thumb overflow-hidden inc-shape default-padding">
+        <!-- Illustration -->
+        <div class="illustration">
+            <img src="{{ url_for('static', filename='new3.png') }}" alt="Illustration">
+        </div>
+        <!-- Illustration -->
+        <div class="container">
+            <div class="row">
+                
+                <div class="col-lg-6 info">
+                    <div class="content">
+                        <h5>Who we are</h5>
+                        <h2 class="area-title">PredYield - Agriculture Yield Prediction</h2>
+                        <p>
+                            PredYield will provide a solution for Indian Agriculture Challenges faced by the farmers by predicting the price and yield of the crop. It will also provide an interface where users can explore easy to understand and ineractive charts and visualizations.
+                        </p>
+                    </div>
+                    <ul class="achivement">
+                        <li>
+                            <div class="fun-fact">
+                                <div class="counter">
+                                    <div class="timer" data-to="15" data-speed="0.1">15</div>
+                                    <div class="operator">+</div>
+                                </div>
+                                <span class="medium">Crops data</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="fun-fact">
+                                <div class="counter">
+                                    <div class="timer" data-to="20" data-speed="0.1">20</div>
+                                    <div class="operator">+</div>
+                                </div>
+                                <span class="medium">Data of states</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <div class="thumb">
+                        <img src="{{ url_for('static', filename='s7.jpg') }}" alt="Thumb">
+                        <<!-- div class="experience">
+                            <h2><strong>36+</strong> Years of experience</h2>
+                        </div> -->
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <!-- End About Area -->
+
+    <!-- Start Services 
+    ============================================= -->
+    <div id="services"class="thumb-services-area half-bg bg-gradient-green default-padding bottom-less">
+        <div class="container">
+            <div class="heading-left text-light">
+                <div class="row">
+                    <div class="col-lg-5">
+                        <h1 class="text-invisible">
+                            Services
+                        </h1>
+                        <!-- <h5>What we do</h5> -->
+                        <br>
+                        <br>
+                        <h2>
+                            What we do
+                        </h2>
+                    </div>
+                    <div class="col-lg-12 offset-lg-1"  style="float: right;">
+                        <p style="padding-top: 40px;">
+                            1. Visualize all the historical data.<br>
+                            2. Predict the yield and the price of various crops.<br>
+                            3. Finding the relation between all features.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="services-content-box">
+            <div class="container">
+                <div class="services-items services-carousel owl-carousel owl-theme">
+                    <!-- Single Item -->
+                    <div class="item">
+                        <div class="thumb">
+                            <img src="{{ url_for('static', filename='new1.jpg') }}" alt="Thumb">
+                        </div>
+                        <div class="content">
+                            <div class="icon">
+                               <!--  <i class="far fa-chart-bar"></i> -->
+                            </div>
+                            <div class="title">
+                                <h5><a href=data>Data Visualization</a></h5>
+                            </div>
+                            <p>
+                               Visualizing all the data on crops and their relationships in form of interactive graphs so people can easily understand and compare. 
+                            </p>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <div class="item">
+                        <div class="thumb">
+                            <img src="{{ url_for('static', filename='2.jpg') }}" alt="Thumb">
+                        </div>
+                        <div class="content">
+                            <div class="icon">
+                                <!-- <i class="flaticon-vegetable"></i> -->
+                            </div>
+                            <div class="title">
+                                <h5><a href=model>Prediction</a></h5>
+                            </div>
+                            <p>
+                                Predicting what will be the possible yield of crops and their prices in different states all across India.
+                                <br></br>
+                            </p>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <div class="item">
+                        <div class="thumb">
+                            <img src="{{ url_for('static', filename='s5.jpg') }}" alt="Thumb">
+                        </div>
+                        <div class="content">
+                            <div class="icon">
+                                <!-- <i class="flaticon-honeycomb"></i> -->
+                            </div>
+                            <div class="title">
+                                <h5><a href=general>General Insights</a></h5>
+                            </div>
+                            <p>
+                                There's always more to the story than what is seen, so here's a peek     into finding some relationships between various features.
+                                <br></br>
+                            </p>
+                        </div>
+                    </div>
+                    <!-- End Single Item -->
+                    <!-- Single Item -->
+                    <!-- <div class="item">
+                        <div class="thumb">
+                            <img src="assets/img/services/44.jpg" alt="Thumb">
+                        </div>
+                        <div class="content">
+                            <div class="icon">
+                                <i class="flaticon-grain"></i>
+                            </div>
+                            <div class="title">
+                                <h5><a href="#">Dairy Products</a></h5>
+                            </div>
+                            <p>
+                                Coming merits and was talent enough far. Sir joy northward sportsmen education. Discovery incommode earnestly no. 
+                            </p>
+                        </div>
+                    </div> -->
+                    <!-- End Single Item -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Services Area -->
+{% endblock content %}

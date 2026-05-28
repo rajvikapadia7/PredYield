@@ -1,0 +1,175 @@
+{% extends "layout.html" %}
+{% block content %}
+    <!-- Start Breadcrumb 
+    ============================================= -->
+    <div class="breadcrumb-area text-center shadow dark bg-fixed text-light" style="background-image: url({{ url_for('static', filename='s6.jpg') }});">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 offset-lg-11 ">
+                    <h1>General Insights</h1>
+                   <!--  <ul class="breadcrumb">
+                        <li><a href="#">State</a></li>
+                        <li class="active">Crops</li>
+                    </ul> -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Breadcrumb -->
+
+    <center style="padding-top: 75px;"> <h4> Guidelines :</h4> </center>
+<div style="padding-left: 50px; padding-right: 50px;"class="row">
+    
+  <div style=""class="col-sm-6"
+  >
+    <ul class="list-group">
+  <li class="list-group-item">You can hover on any of the state and click on the name to navigate to that page</li>
+  <li class="list-group-item">Every plot contains a handly tool bar in top-right</li>
+  <li class="list-group-item">To compare limited states you can diseclect the states and compare only what you are focusing on</li>
+</ul>
+  </div>
+  <div class="col-sm-6">
+    <ul class="list-group">
+  <li class="list-group-item">All the graphs are interactive </li>
+  <li class="list-group-item">You can zoom in and out, select spectic parts and hover over graph lines</li>
+  <li class="list-group-item">You can always reset back to the initial graph and start exploring all over.<br><br></li>
+</ul>
+  </div>
+</div>
+
+    <div class="container">
+    <div class="card">
+      <div class="face face1">
+        <div class="content">
+          <div class="icon">
+          	<img class="vertical-center" src="{{ url_for('static', filename='a.jpg') }}">
+          </div>
+        </div>
+      </div>
+      <div class="face face2">
+        <div class="content">
+          <h3>
+            <a href=general1 target="_blank">Rainfall over years</a>
+          </h3>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="face face1">
+        <div class="content">
+          <div class="icon">
+          	<img class="vertical-center" src="{{ url_for('static', filename='b.jpg') }}">
+          </div>
+        </div>
+      </div>
+      <div class="face face2">
+        <div class="content">
+          <h3>
+            <a href=general2 target="_blank">Temperature over years</a>
+          </h3>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="face face1">
+        <div class="content">
+          <div class="icon">
+          	<img class="vertical-center" src="{{ url_for('static', filename='c.jpg') }}">
+          </div>
+        </div>
+      </div>
+      <div class="face face2">
+        <div class="content">
+          <h3>
+            <a href=general3 target="_blank">Yields relationship with fertilizer</a>
+          </h3>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="face face1">
+        <div class="content">
+          <div class="icon">
+          	<img class="vertical-center" src="{{ url_for('static', filename='d.jpg') }}">
+          </div>
+        </div>
+      </div>
+      <div class="face face2">
+        <div class="content">
+          <h3>
+            <a href=general4 target="_blank">Yields relationship with irrigation</a>
+          </h3>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="card">
+      <div class="face face1">
+        <div class="content">
+          <div class="icon">
+            <img class="vertical-center" src="{{ url_for('static', filename='e.png') }}">
+          </div>
+        </div>
+      </div>
+      <div class="face face2">
+        <div class="content">
+          <h3>
+            <a href=general5 target="_blank">Price over years</a>
+          </h3>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="face face1">
+        <div class="content">
+          <div class="icon">
+            <img class="vertical-center" src="{{ url_for('static', filename='f.png') }}">
+          </div>
+        </div>
+      </div>
+      <div class="face face2">
+        <div class="content">
+          <h3>
+            <a href=general6 target="_blank">State area over years</a>
+          </h3>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="face face1">
+        <div class="content">
+          <div class="icon">
+            <img class="vertical-center" src="{{ url_for('static', filename='g.png') }}">
+          </div>
+        </div>
+      </div>
+      <div class="face face2">
+        <div class="content">
+          <h3>
+            <a href=general7 target="_blank">State rainfall over years</a>
+          </h3>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="face face1">
+        <div class="content">
+          <div class="icon">
+            <img class="vertical-center" src="{{ url_for('static', filename='h.png') }}">
+          </div>
+        </div>
+      </div>
+      <div class="face face2">
+        <div class="content">
+          <h3>
+            <a href=general8 target="_blank">Cropwise area over years</a>
+          </h3>
+        </div>
+      </div>
+    </div>
+  </div>
+
+	<!-- Form section -->
+{% endblock content %}
